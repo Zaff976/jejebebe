@@ -1,0 +1,2 @@
+/*! JÉJÉBÉBÉ © 2026. Tous droits réservés. Reproduction interdite. */
+window.JJB_CONFIG={supabaseUrl:"https://iqtnwvdjsclkzowifgoq.supabase.co",supabaseKey:"sb_publishable_Iwj2mUbeiuHDMFormkuXmQ_I9zXH5Y7",vapidPublic:"BO6JqJmKWZSStWUI97bNfFQj1zxu48USHa6G64cXldvmgqaXPkSSs5BHXENDKk1pdPI8d05tgeS1XdKWqrVZJo4"};
